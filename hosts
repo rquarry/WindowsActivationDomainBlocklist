@@ -1,12 +1,12 @@
-activation.sls.microsoft.com
-validation.sls.microsoft.com
-activation-v2.sls.microsoft.com
-validation-v2.sls.microsoft.com
-activation-v3.sls.microsoft.com
-validation-v3.sls.microsoft.com
-displaycatalog.mp.microsoft.com
-licensing.mp.microsoft.com
-purchase.mp.microsoft.com
-displaycatalog.md.mp.microsoft.com
-licensing.md.mp.microsoft.com
-purchase.md.mp.microsoft.com
+0.0.0.0 activation.sls.microsoft.com
+0.0.0.0 validation.sls.microsoft.com
+0.0.0.0 activation-v2.sls.microsoft.com
+0.0.0.0 validation-v2.sls.microsoft.com
+0.0.0.0 activation-v3.sls.microsoft.com
+0.0.0.0 validation-v3.sls.microsoft.com
+0.0.0.0 displaycatalog.mp.microsoft.com
+0.0.0.0 licensing.mp.microsoft.com
+0.0.0.0 purchase.mp.microsoft.com
+0.0.0.0 displaycatalog.md.mp.microsoft.com
+0.0.0.0 licensing.md.mp.microsoft.com
+0.0.0.0 purchase.md.mp.microsoft.com
