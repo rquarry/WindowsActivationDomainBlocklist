@@ -1,3 +1,5 @@
+# Test comment
+
 0.0.0.0 activation.sls.microsoft.com
 0.0.0.0 validation.sls.microsoft.com
 0.0.0.0 activation-v2.sls.microsoft.com
